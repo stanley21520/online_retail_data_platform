@@ -1,0 +1,1 @@
+SELECT customer_id, TRIM(first_name) AS first_name, TRIM(last_name) AS last_name, LOWER(TRIM(email)) AS email, TRIM(phone) AS phone, signup_date, is_active, created_at, updated_at, CASE WHEN email IS NOT NULL AND COUNT(*) OVER (PARTITION BY LOWER(TRIM(email))) > 1 THEN TRUE ELSE FALSE END AS is_potential_duplicate FROM {{ source('raw', 'customers') }}

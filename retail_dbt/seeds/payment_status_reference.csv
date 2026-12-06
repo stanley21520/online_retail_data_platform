@@ -1,0 +1,5 @@
+payment_status,description
+successful,Payment marked as successful
+failed,Payment marked as failed
+pending,Payment awaiting completion
+refunded,Payment marked as refunded

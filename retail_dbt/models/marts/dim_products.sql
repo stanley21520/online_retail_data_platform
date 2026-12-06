@@ -1,0 +1,1 @@
+SELECT product_id, product_name, sku, category_id, unit_price, cost_price, is_active, created_at, updated_at FROM {{ ref('stg_products') }}

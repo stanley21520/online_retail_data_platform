@@ -1,0 +1,1 @@
+SELECT product_id, TRIM(product_name) AS product_name, TRIM(sku) AS sku, category_id, unit_price, cost_price, is_active, created_at, updated_at FROM {{ source('raw', 'products') }}
