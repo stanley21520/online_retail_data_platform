@@ -5,3 +5,6 @@ __pycache__/
 logs/
 dbt_project/target/
 dbt_project/dbt_packages/
+src/extract_backup.py
+retail_dbt/target/
+retail_dbt/dbt_packages/
